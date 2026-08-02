@@ -1,17 +1,32 @@
 # smk-labs
 
-Everything [Seyed M. Keramati](https://github.com/SMKeramati) builds for Claude Code: plugins, skills, commands, and agents. One marketplace, organized by category.
+Everything [Seyed M. Keramati](https://github.com/SMKeramati) builds for Claude Code: plugins, skills, commands, and agents.
+
+Persian and RTL are first-class here, not an afterthought.
+
+## Start here
+
+**[claude-plugins](https://github.com/smk-labs/claude-plugins)** is the marketplace and the full catalog.
 
 ```
 /plugin marketplace add smk-labs/claude-plugins
 ```
 
-Start with **[claude-plugins](https://github.com/smk-labs/claude-plugins)**: the marketplace and the full catalog.
+A few of what is in it:
 
-Standalone CLI tools live here too:
+- **readable**: replies as styled cards, so Persian and RTL render correctly instead of scrambling.
+- **cursor-delegate**: run coding and writing tasks on a Cursor subscription's quota instead of Claude's.
+- **decode**: a narrated tour of a codebase, for people who do not read code.
+- **spring-clean**: deep-clean a repo, then leave architecture tests so it stays clean.
 
-- [claude-sync](https://github.com/smk-labs/claude-sync): see your Claude Code sessions across every account.
-- [claude-rtl](https://github.com/smk-labs/claude-rtl): fixes right-to-left Persian text in Claude Desktop on macOS.
-- [backlog-overview](https://github.com/smk-labs/backlog-overview): cross-project Backlog.md overview in pure bash.
+## Tools, not plugins
 
-The gstack repos here package [Garry Tan's gstack](https://github.com/garrytan/gstack). Not our work; all credit belongs upstream.
+- [claude-deck](https://github.com/smk-labs/claude-deck): run many Claude accounts side by side on one machine, with a usage dashboard. Ships `claude-sync`, which gives every account and profile the same Claude Code session list.
+- [claude-config](https://github.com/smk-labs/claude-config): my `~/.claude`, versioned. Clone it as `~/.claude` on a new machine.
+- [backlog-overview](https://github.com/smk-labs/backlog-overview): what is in progress across every project, in pure bash.
+
+## Packaged from others
+
+[gstack](https://github.com/smk-labs/gstack) packages [Garry Tan's gstack](https://github.com/garrytan/gstack) as a Claude Code plugin. Not my work; all credit and ongoing development belong upstream.
+
+Archived repos here are retired on purpose. Each one's README says what replaced it.
