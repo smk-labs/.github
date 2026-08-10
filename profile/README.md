@@ -51,15 +51,26 @@ curl -fsSL https://raw.githubusercontent.com/smk-labs/zemzeme/main/install.sh | 
 
 **One marketplace for everything built here for Claude Code**: plugins, skills, commands, and agents, organized by category.
 
-Add the marketplace once, then pick whichever plugins you want from inside Claude Code.
+Add the marketplace once, then pick whichever plugins you want. In the **desktop app**:
+
+```
+Customize → Plugins → + → Add marketplace
+      → Add from a repository
+      → smk-labs/claude-plugins
+```
+
+Then `Browse plugins → readable → Install`, once per plugin.
+
+In the terminal instead:
 
 ```
 /plugin marketplace add smk-labs/claude-plugins
+/plugin install readable@smk
 ```
 
 <sub>Twelve plugins plus one packaged from upstream · nothing edits your <code>CLAUDE.md</code> behind your back</sub>
 
-**[Browse the catalog →](https://github.com/smk-labs/claude-plugins)**
+**[Browse the catalog, and how to keep it updated →](https://github.com/smk-labs/claude-plugins#install)**
 
 </td>
 </tr>
